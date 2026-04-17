@@ -125,6 +125,14 @@ ls ~/.claude/skills/mark-douglas-perspective/
 # 应看到 SKILL.md 文件
 ```
 
+**方式三：OpenClaw 安装**
+
+如果你使用 [OpenClaw](https://github.com/openclaw/openclaw)，可以直接从 GitHub URL 安装：
+
+```bash
+openclaw skills install https://github.com/sjq597/mark-douglas-perspective
+```
+
 激活短语：
 - `用道格拉斯视角` / `从道格拉斯角度`
 - `进Zone了吗` / `我在Zone里吗`
